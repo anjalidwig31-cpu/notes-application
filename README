@@ -1,0 +1,25 @@
+
+# Notes App
+
+A backend-focused Notes Application built using Node.js, Express.js and MongoDB.
+
+## Features
+
+- Create notes
+- View all notes
+- View a single note
+- Update notes
+- Delete notes
+- User authentication
+
+## Tech Stack
+
+- JavaScript
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+
+## Project Status
+
+Currently under development.
